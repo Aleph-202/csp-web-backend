@@ -1,0 +1,392 @@
+"General"
+{
+"ProjectType" = "local"
+"AutoLoadTemplate" = "%s.php;class.%s.php;"
+"IncludeDirs" = ""
+}
+"Configurations"
+{
+    "Local|PHP 5.3"
+    {
+    }
+    "Staging|PHP 5.3"
+    {
+    }
+    "Production|PHP 5.3"
+    {
+    }
+    "Local|PHP 5.2"
+    {
+    }
+    "Staging|PHP 5.2"
+    {
+    }
+    "Production|PHP 5.2"
+    {
+    }
+}
+"Files"
+{
+    "index.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\addFriend.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\addServer.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\05o.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\06p.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\07o.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\120c.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\135h.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\197h.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\200d.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\207.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\209.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\209a.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\210.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\218.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\226.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\228.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\229.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\229a.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\229b.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\229c.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\229d.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\232.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\232a.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\243.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\243a.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\244.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\builds\\android\\253.apk"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\changePassword.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\clearLogs.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\compare.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\count.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\dropbox.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\email.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\facebook.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\facebookGet.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\featureGet.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\featureGet2.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\featureReq.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\featureVote.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\geoip.inc"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\getInfo.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\getip.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\getMaps2.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\getScoreBoard.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\inc"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\inc\\include.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\inc\\includeAcc.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\index1.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\log.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\logbutton.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\login.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\login2.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\logMsg.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\mapList.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\mapList2.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\mapRefresh.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\mapScore.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\mapScore2.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\match.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\match2.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\modlog.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\mycountry.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\myip.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\notPlayed.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\ping.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\pingServer.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\play.html"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\register.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\resetAccount.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\resetPassword.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\serverList.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\setinfo.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\test.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\test2.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\time.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\uploadAvatar.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\uploadMap.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\uploadScreenshot.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\userMapList.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\versionList.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\view.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "server\\votekick.php"
+    {
+    "ProjRelPath" = "T"
+    }
+    "view2.php"
+    {
+    "ProjRelPath" = "T"
+    }
+}
+"ProjStartupServices"
+{
+}
+"Globals"
+{
+}
+"References"
+{
+"PhpReference" = "image"
+"PhpReference" = "apd"
+"PhpReference" = "sockets"
+"PhpReference" = "apc"
+"PhpReference" = "wincache"
+}

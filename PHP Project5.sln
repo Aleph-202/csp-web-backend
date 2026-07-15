@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{1863889A-00DF-4350-BA39-669CA949CB81}") = "PHP Project5", "PHP Project5\PHP Project5.phpproj", "{7358C2F2-3843-4A51-AB54-3D3E5B286AB4}"
+EndProject
+Global
+	GlobalSection(SubversionScc) = preSolution
+		Svn-Managed = True
+		Manager = AnkhSVN - Subversion Support for Visual Studio
+	EndGlobalSection
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Local|PHP 5.2 = Local|PHP 5.2
+		Local|PHP 5.3 = Local|PHP 5.3
+		Production|PHP 5.2 = Production|PHP 5.2
+		Production|PHP 5.3 = Production|PHP 5.3
+		Staging|PHP 5.2 = Staging|PHP 5.2
+		Staging|PHP 5.3 = Staging|PHP 5.3
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7358C2F2-3843-4A51-AB54-3D3E5B286AB4}.Local|PHP 5.2.ActiveCfg = Local|PHP 5.2
+		{7358C2F2-3843-4A51-AB54-3D3E5B286AB4}.Local|PHP 5.2.Deploy.0 = Local|PHP 5.2
+		{7358C2F2-3843-4A51-AB54-3D3E5B286AB4}.Local|PHP 5.3.ActiveCfg = Local|PHP 5.3
+		{7358C2F2-3843-4A51-AB54-3D3E5B286AB4}.Local|PHP 5.3.Deploy.0 = Local|PHP 5.3
+		{7358C2F2-3843-4A51-AB54-3D3E5B286AB4}.Production|PHP 5.2.ActiveCfg = Production|PHP 5.2
+		{7358C2F2-3843-4A51-AB54-3D3E5B286AB4}.Production|PHP 5.2.Deploy.0 = Production|PHP 5.2
+		{7358C2F2-3843-4A51-AB54-3D3E5B286AB4}.Production|PHP 5.3.ActiveCfg = Production|PHP 5.3
+		{7358C2F2-3843-4A51-AB54-3D3E5B286AB4}.Production|PHP 5.3.Deploy.0 = Production|PHP 5.3
+		{7358C2F2-3843-4A51-AB54-3D3E5B286AB4}.Staging|PHP 5.2.ActiveCfg = Staging|PHP 5.2
+		{7358C2F2-3843-4A51-AB54-3D3E5B286AB4}.Staging|PHP 5.2.Deploy.0 = Staging|PHP 5.2
+		{7358C2F2-3843-4A51-AB54-3D3E5B286AB4}.Staging|PHP 5.3.ActiveCfg = Staging|PHP 5.3
+		{7358C2F2-3843-4A51-AB54-3D3E5B286AB4}.Staging|PHP 5.3.Deploy.0 = Staging|PHP 5.3
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
