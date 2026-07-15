@@ -1,0 +1,3 @@
+http://127.0.0.1:1080/server/
+http://127.0.0.1:1080/server/maps/
+http://127.0.0.1:1080/server/maps/txt/

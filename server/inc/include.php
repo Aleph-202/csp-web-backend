@@ -1,6 +1,5 @@
 <?php
 //header("Content-Type: text/plain");
-
 $timeStart= microtime();
 date_default_timezone_set('UTC');
 $date= date('Y-m-d H:i:s');
@@ -13,7 +12,9 @@ $hostPath = "http://$_SERVER[SERVER_NAME]/server/";
 //	file_put_contents("log.txt","$date $_SERVER[REQUEST_URI] $dump\r\n", FILE_APPEND);
 
 error_reporting(E_ALL ^ E_NOTICE);
-set_error_handler("myErrorHandler",E_ALL ^ E_NOTICE);
+//set_error_handler("myErrorHandler",E_ALL ^ E_NOTICE);
+error_reporting(E_ALL & ~E_NOTICE & ~E_DEPRECATED);
+set_error_handler("myErrorHandler", E_ALL & ~E_NOTICE & ~E_DEPRECATED);
 
 function compare($str)
 {
@@ -37,9 +38,9 @@ function print3($str)
 //	$link = mysql_connect('127.0.0.1:3307', 'friuns', 'er54s4');
 
 if($_SERVER["REMOTE_ADDR"] == "127.0.0.1")
-	$link = mysql_connect('66.225.253.200:3306', 'friuns', 'er54s456');
+	$link = mysql_connect('127.0.0.1:3306', 'root', '');
 else
-	$link = mysql_connect('66.225.253.200:3306', 'friuns', 'er54s456');
+	$link = mysql_connect('127.0.0.1:3306', 'root', '');
 
 if (!$link)	
 	trigger_error( "Couldn't connect to MySQL" );
