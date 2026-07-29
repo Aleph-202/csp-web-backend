@@ -23,7 +23,7 @@ function compare($str)
 
 function print3($str)
 {
-	$fp = fsockopen("udp://85.29.112.40", 20202, $errno, $errstr);
+	$fp = fsockopen("udp://127.0.0.1", 20202, $errno, $errstr);
 	if($fp)
 	{
 		fwrite($fp, $str);	
