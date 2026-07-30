@@ -4,10 +4,14 @@ const net = require('net');
 const dgram = require('dgram');
 const fs = require('fs');
 const path = require('path');
+const http = require('http');
 
 const TCP_PORT = 5203;
 const UDP_RELAY_PORT = 20202;
 const LOG_FILE = path.join(__dirname, 'logs', 'chatTcpServer.txt');
+
+const PHP_HOST = '127.0.0.1';
+const PHP_PORT = 1080;
 
 
 function log(message) {
@@ -266,6 +270,9 @@ class Client {
                     this.broadcastToChannel(channelName, PacketType.UserJoinedChannel, () => {
                         return this.writeUserView();
                     }, this);
+
+                    
+                    sendHistory(this, channelName);
                     break;
                 }
 
@@ -288,6 +295,9 @@ class Client {
                             writeString(text)
                         ]);
                     });
+
+                    
+                    saveMessage(this.nick, this.socket.remoteAddress, channelName, text, this.version);
 
                     
                     const udpMsg = `CHAT|${channelName}|${this.nick}|${text.replace(/\|/g, '&#124;').replace(/[\r\n]/g, '')}`;
@@ -436,6 +446,95 @@ class Client {
             }
         }
     }
+}
+
+
+function phpGet(path, callback) {
+    const options = {
+        hostname: PHP_HOST,
+        port: PHP_PORT,
+        path: path,
+        method: 'GET'
+    };
+    const req = http.request(options, (res) => {
+        let data = '';
+        res.on('data', (chunk) => { data += chunk; });
+        res.on('end', () => { callback(null, data.trim()); });
+    });
+    req.on('error', (e) => { callback(e, null); });
+    req.setTimeout(5000, () => { req.destroy(); callback(new Error('timeout'), null); });
+    req.end();
+}
+
+function saveMessage(nick, ip, channelName, text, version) {
+    const params = new URLSearchParams({
+        name: nick,
+        msg: text,
+        version: version,
+        source: channelName,
+        ip: ip
+    });
+    const path = `/server/chatSend.php?${params.toString()}`;
+
+    phpGet(path, (err, result) => {
+        if (err) {
+            log(`chatSend error: ${err.message}`);
+        } else {
+            log(`  -> Saved via PHP: msgID=${result}`);
+        }
+    });
+}
+
+function loadHistory(channelName, limit, callback) {
+    const params = new URLSearchParams({
+        source: channelName,
+        limit: String(limit)
+    });
+    const path = `/server/chatGet.php?${params.toString()}`;
+
+    phpGet(path, (err, result) => {
+        if (err) {
+            log(`chatGet error: ${err.message}`);
+            callback([]);
+            return;
+        }
+        if (!result) {
+            callback([]);
+            return;
+        }
+        const lines = result.split('\n').filter(l => l.trim());
+        const messages = lines.map(line => {
+            const parts = line.split('|');
+            return {
+                msgID: parts[0] || '',
+                name: parts[1] || '',
+                msg: parts[2] || '',
+                version: parts[3] || '',
+                updateTime: parts[4] || '',
+                source: parts[5] || ''
+            };
+        });
+        callback(messages);
+    });
+}
+
+function sendHistory(client, channelName) {
+    loadHistory(channelName, 50, (messages) => {
+        if (messages.length === 0) return;
+
+        log(`  -> Sending ${messages.length} history messages to ${client.nick}`);
+
+        for (const m of messages) {
+            const packet = buildPacket(PacketType.Message, () => {
+                return Buffer.concat([
+                    writeString(channelName),
+                    writeString(m.name),
+                    writeString(m.msg)
+                ]);
+            });
+            client.sendRaw(packet);
+        }
+    });
 }
 
 

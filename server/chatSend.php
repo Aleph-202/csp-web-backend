@@ -19,7 +19,7 @@ if ($rs && mysql_num_rows($rs)) {
 }
 
 
-$ip = $_SERVER['REMOTE_ADDR'];
+$ip = tryget("ip", 45, $_SERVER['REMOTE_ADDR']);
 $date = date('Y-m-d');
 $datetime = date('Y-m-d H:i:s');
 
